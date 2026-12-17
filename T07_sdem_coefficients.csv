@@ -1,0 +1,13 @@
+"term","estimate","se"
+"lambda",-0.1641,0.2157
+"(Intercept)",29.4969,21.7031
+"Poverty",-1.0978,0.291
+"SchoolBuild",0.0802,0.1935
+"MedicalPerson",0.017,0.0088
+"Electricity",-0.09,0.1012
+"Water",0.0581,0.0666
+"lag.Poverty",0.4046,0.5176
+"lag.SchoolBuild",0.4366,0.3474
+"lag.MedicalPerson",0.008,0.0177
+"lag.Electricity",0.0125,0.1382
+"lag.Water",0.0528,0.0854

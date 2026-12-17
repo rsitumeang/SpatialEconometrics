@@ -1,0 +1,13 @@
+"test","statistic","p_value"
+"Normality (Shapiro-Wilk)",0.8699,2e-04
+"Heteroscedasticity (Breusch-Pagan)",3.7805,0.5814
+"Residual Moran's I (KNN2)",-0.0584,0.5512
+"LM error (KNN2)",0.1672,0.6826
+"LM lag (KNN2)",1.3728,0.2413
+"Robust LM error (KNN2)",2.2833,0.1308
+"Robust LM lag (KNN2)",3.4889,0.0618
+"Residual Moran's I (KNN3)",0.0365,0.225
+"LM error (KNN3)",0.0988,0.7533
+"LM lag (KNN3)",2.5134,0.1129
+"Robust LM error (KNN3)",0.671,0.4127
+"Robust LM lag (KNN3)",3.0856,0.079
